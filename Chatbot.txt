@@ -1,0 +1,29 @@
+import java.util.Scanner;
+public class Chatbot{
+	public static void main(String[] args){
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Chatbot: Hi! How can i help you?");
+		String msg = sc.nextLine().toLowerCase();
+		
+		if(msg.contains("hi")||msg.contains("hello")||msg.contains("hey")){
+			System.out.println("Chatbot: How are you?...");
+		}else if(msg.contains("How are you")){
+			System.out.println("Chatbot: Thanks for concern ,I am Fantastic!!!");
+		}else if(msg.contains("What is your name")){
+			System.out.println("Chatbot: I am your simple java chatbot!!");
+		}else{
+			System.out.println("Chatbot: Sorry, i don't understand");
+		}
+		
+		sc.close();
+	}
+}
+
+
+
+//Output: java Chatbot
+Chatbot: Hi! How can i help you?
+hey
+Chatbot: How are you?...
+design@design-HP-ProDesk
